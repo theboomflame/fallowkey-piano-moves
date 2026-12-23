@@ -75,3 +75,23 @@
     render();
   }
 })();
+
+// The quiet opening beat echoes a raised piano lid. Controls never wait for it.
+(() => {
+  const main = document.querySelector('main');
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!main || motion.matches) return;
+  main.classList.add('fk-live');
+  const groups = main.querySelectorAll('.fk-grid, .cards, .fk-brief-steps, .planner-layout, .fk-service-feature, .mini');
+  groups.forEach(group => [...group.children].forEach((child, i) => child.style.setProperty('--note', Math.min(i, 4))));
+  if (!('IntersectionObserver' in window)) return;
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(({target, isIntersecting}) => {
+      if (isIntersecting) {
+        target.classList.add('fk-arrived');
+        observer.unobserve(target);
+      }
+    });
+  }, {threshold:.14});
+  groups.forEach(group => observer.observe(group));
+})();

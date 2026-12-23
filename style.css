@@ -37,3 +37,33 @@ html{scroll-padding-top:6.5rem}
 .site-head{position:sticky;top:0;z-index:20}
 .skip{z-index:30}
 @media(max-width:760px){html{scroll-padding-top:10rem}}
+
+/* Fallowkey: warm low-light opening, moving piano-lid cut, short measured beats. */
+.fk-cover::before{content:"";height:2px;position:absolute;bottom:0;left:0;right:0;background:#b9a175;z-index:1;transform-origin:left}
+.fk-live .fk-cover::before{animation:fk-beam 900ms 150ms both}
+.fk-live .fk-cover>img{animation:fk-lid 1350ms cubic-bezier(.66,.04,.18,1) both}
+.fk-live h1{animation:fk-title 680ms cubic-bezier(.17,.7,.26,1) both}
+.fk-live .fk-headline p,.fk-live .inner>.lede{animation:fk-note 600ms 110ms both}
+.fk-live .fk-arrived.fk-grid article,.fk-live .fk-arrived.cards article,.fk-live .fk-arrived.fk-brief-steps li,
+.fk-live .fk-arrived.planner-layout>* ,.fk-live .fk-arrived.fk-service-feature>* ,.fk-live .fk-arrived.mini>*{
+ animation:fk-note 620ms cubic-bezier(.17,.7,.26,1) both;animation-delay:calc(var(--note,0)*82ms)
+}
+.fk-service-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(1.2rem,5vw,4rem);align-items:center;margin-block:clamp(2.5rem,6vw,5rem);background:#eae3d5}
+.fk-service-feature figure{margin:0;overflow:hidden}
+.fk-service-feature img{width:100%;height:clamp(15rem,35vw,29rem);object-fit:cover;object-position:center 69%}
+.fk-service-feature>div{padding:clamp(1.35rem,3vw,3.15rem)}
+.fk-service-feature h2{font-size:clamp(2rem,4.3vw,4.1rem);margin:0 0 1rem}
+.fk-brief-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;padding:0;margin:0 0 1.4rem;gap:.6rem}
+.fk-brief-steps li{display:grid;gap:.15rem;padding:.62rem .78rem;border-top:2px solid #ad9469;min-width:0;background:#ede7d8;font-size:.91rem}
+.fk-brief-steps span{color:#45435e;line-height:1.28}
+.fk-live #brief:not([hidden]){animation:fk-note 360ms both}
+.fk-live .event-list li:first-child{animation:fk-note 310ms both}
+.fk-live details[open]>*:not(summary){animation:fk-note 320ms both}
+.fk-live .button,.fk-live .quiet{transition:box-shadow .24s,background-color .24s}
+.fk-live .button:hover,.fk-live .quiet:hover:not(:disabled){box-shadow:0 3px 0 #b7a27c}
+@keyframes fk-lid{from{clip-path:polygon(0 80%,100% 99%,100% 100%,0 100%);transform:scale(1.035)}to{clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transform:none}}
+@keyframes fk-title{from{opacity:.58;transform:translateY(.23em);letter-spacing:-.069em}to{opacity:1;transform:none}}
+@keyframes fk-note{from{opacity:.58;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fk-beam{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
+@media(max-width:650px){.fk-service-feature{grid-template-columns:1fr;gap:0}.fk-service-feature img{height:clamp(14rem,60vw,21rem)}.fk-brief-steps{gap:.35rem}.fk-brief-steps li{padding:.55rem .42rem;font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){.fk-live *, .fk-live *::before,.fk-live *::after{animation:none!important;transition:none!important}}
