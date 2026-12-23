@@ -67,3 +67,7 @@ html{scroll-padding-top:6.5rem}
 @keyframes fk-beam{from{transform:scaleX(.02)}to{transform:scaleX(1)}}
 @media(max-width:650px){.fk-service-feature{grid-template-columns:1fr;gap:0}.fk-service-feature img{height:clamp(14rem,60vw,21rem)}.fk-brief-steps{gap:.35rem}.fk-brief-steps li{padding:.55rem .42rem;font-size:.8rem}}
 @media(prefers-reduced-motion:reduce){.fk-live *, .fk-live *::before,.fk-live *::after{animation:none!important;transition:none!important}}
+
+/* Keep the animated photo overscan inside the hero, not the page. */
+.fk-cover{overflow:hidden}
+@supports (overflow:clip){.fk-cover{overflow:clip}}
