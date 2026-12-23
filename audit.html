@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,follow"><meta name="theme-color" content="#1e2042"><link rel="stylesheet" href="style.css"><title>Event audit | Fallowkey Piano Moves</title></head>
+<body data-page="audit">
+<a href="#main" class="skip">Skip to content</a>
+<header class="site-head"><div class="container bar">
+<a class="brand" href="index.html" aria-label="Fallowkey home"><span class="mark" aria-hidden="true">F</span><span>Fallowkey <small>Piano moves</small></span></a>
+<nav aria-label="Primary navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="planner.html">Move planner</a><a href="audit.html" aria-current="page">Event audit</a></nav>
+</div></header>
+<main id="main"><div class="container inner audit"><p class="eyebrow">03 / MEASUREMENT</p><h1>Inspect what was observed.</h1>
+<p class="lede">Logging starts off. If you turn it on, this demo keeps up to 40 named events in this tab’s browser session. It does not send event data or save planner choices.</p>
+<section class="form-panel audit-controls" aria-labelledby="controls-title"><h2 id="controls-title">Event controls</h2><p id="audit-status" role="status">Logging is off.</p><div class="buttons"><button type="button" class="button" id="enable-events">Enable local logging</button><button type="button" class="quiet" id="clear-events">Clear history</button><button type="button" class="quiet danger" id="stop-events">Stop and clear</button><button type="button" class="quiet" id="export-events">Export JSON</button></div>
+<p class="note">Exporting saves a file to your device. Clearing the tab’s history can’t remove files you already saved. Closing the tab normally ends the demo session; use Stop and clear to wipe it explicitly.</p></section>
+<section class="form-panel" aria-labelledby="events-title"><h2 id="events-title">Recorded events</h2><p id="empty-log">No events to show. Enable local logging here, then try the service or planner.</p><ol id="event-list" class="event-list"></ol></section>
+<section class="mini"><h2>What the log does not know</h2><p>A planner start isn’t a customer enquiry. A brief download request isn’t a confirmed file save or a booking. The event log has only sequence, event name, page and UTC minute. No tracking happens before you enable it.</p></section></div></main>
+<footer><div class="container bar foot"><p>Fallowkey is a fictional piano logistics service.<br>No moves can be booked on this site.</p><p>A portfolio concept by <strong>Theboomflame.</strong></p></div></footer>
+<script src="events.js"></script><script src="site.js"></script>
+</body></html>

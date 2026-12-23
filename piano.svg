@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="560" viewBox="0 0 680 560" role="img">
+<title>Grand piano mapped on a venue grid</title>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a5a6c0" stroke-width=".7"/></pattern><linearGradient id="body" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#343758"/><stop offset="1" stop-color="#161731"/></linearGradient></defs>
+<rect width="680" height="560" fill="#daddf3"/><rect x="26" y="28" width="628" height="504" rx="11" fill="url(#grid)" stroke="#a6a7c2"/>
+<circle cx="342" cy="284" r="208" fill="#dce99e" stroke="#30324e" stroke-width="3"/>
+<path d="M145 421H219M468 147H565M147 153V421M563 147v280M200 470h274" fill="none" stroke="#565674" stroke-width="2" stroke-dasharray="5 6"/>
+<g transform="translate(341 283) rotate(-18) translate(-341 -283)">
+<path d="M228 415h221l38-105c13-34-7-69-40-80-26-9-40-26-41-52l-1-38c0-27-18-47-45-47h-86c-50 0-72 27-72 72v222c0 14 11 28 26 28z" fill="#20213f" opacity=".22" transform="translate(10 15)"/>
+<path d="M228 415h221l38-105c13-34-7-69-40-80-26-9-40-26-41-52l-1-38c0-27-18-47-45-47h-86c-50 0-72 27-72 72v222c0 14 11 28 26 28z" fill="url(#body)" stroke="#565879" stroke-width="5"/>
+<path d="M258 355h172l41-75c-11-33-70-38-78-87l-10-53c-3-16-13-28-35-28h-66c-39 0-61 28-61 64v162c0 10 5 17 16 17z" fill="#5b5c87" stroke="#a9aac5" stroke-width="3"/>
+<path d="M244 183v139h170l32-41c-24-16-52-27-63-57l-20-75c-6-16-18-21-35-21h-42c-23 0-42 20-42 55z" fill="#b8a89a" stroke="#e3d0ae" stroke-width="4"/>
+<path d="M266 159v150m14-155v155m14-157v157m14-160 1 160m14-162 2 162m10-162 8 162m4-156 14 156m-4-143 23 143m-13-117 28 117m-14-86 28 86m-9-63 24 55" fill="none" stroke="#51435c" stroke-width="1.4"/>
+<path d="M235 359h207v44H235z" fill="#faf6eb" stroke="#151730" stroke-width="3"/>
+<path d="M253 360v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41m17-41v41" stroke="#565674" stroke-width="1.3"/>
+<path d="M249 359h8v23h-8zm17 0h8v23h-8zm34 0h8v23h-8zm17 0h8v23h-8zm17 0h8v23h-8zm34 0h8v23h-8zm17 0h8v23h-8zm34 0h8v23h-8z" fill="#242544"/>
+</g>
+<circle cx="147" cy="153" r="5" fill="#20213f"/><circle cx="563" cy="427" r="5" fill="#20213f"/><circle cx="474" cy="470" r="5" fill="#20213f"/>
+<text x="47" y="63" font-family="monospace" font-size="15" fill="#36384f" letter-spacing="1">FALLOWKEY / MOVE STUDY</text>
+<text x="633" y="508" text-anchor="end" font-family="monospace" font-size="14" fill="#36384f" letter-spacing="1">ILLUSTRATED · NOT TO SCALE</text>
+</svg>
