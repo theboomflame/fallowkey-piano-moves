@@ -11,3 +11,29 @@ nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}nav a{border-radius:3
 footer{background:var(--navy);color:#e8ebf4}.foot p{margin:0;font-size:.86rem}
 @media(max-width:730px){.hero{min-height:0;grid-template-columns:1fr;gap:23px}.hero h1{max-width:16ch}.hero-art{max-width:560px}.home-bottom,.planner-layout,.cards{grid-template-columns:1fr}.home-bottom{gap:14px}.cards article,.form-panel,.mini{padding:16px}.inner h1{max-width:100%}.site-head .bar{gap:5px;min-height:0}.event-list li{grid-template-columns:35px minmax(0,1fr) minmax(0,1fr)}.event-name{grid-column:2/4}.event-page{grid-column:2}.event-time{grid-column:3}.foot{padding:20px 0}.bar nav{column-gap:2px}nav a{padding:8px 7px;font-size:.83rem}}
 @media(max-width:410px){.container{width:calc(100% - 30px)}.hero{padding-top:26px;padding-bottom:29px}.hero h1{font-size:2.8rem}.site-head .bar{padding-top:10px;padding-bottom:8px}}
+
+/* A recital-room photograph, bold editorial type and plain-English planning details. */
+.fk-cover{position:relative;display:grid;align-items:center;min-height:clamp(32rem,69svh,55rem);isolation:isolate;background:#17192f;color:var(--white)}
+.fk-cover>img,.fk-cover::after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 56%;z-index:-2}
+.fk-cover::after{content:"";z-index:-1;background:linear-gradient(90deg,rgba(17,17,35,.94),rgba(17,17,35,.81) 37%,rgba(17,17,35,.12) 100%)}
+.fk-headline{padding-block:clamp(3rem,8vw,8rem)}
+.fk-headline h1{font-size:clamp(3rem,7.1vw,7.1rem);line-height:.94;letter-spacing:-.054em;max-width:12ch}
+.fk-headline p{font-size:clamp(1.05rem,1.9vw,1.32rem);margin:1.25rem 0 1.5rem;max-width:39ch;color:#f5f0ed}
+.fk-headline .button{background:var(--lime);color:var(--navy);border-color:var(--lime);border-radius:2px}
+.fk-headline .textlink{display:inline-flex;min-height:46px;align-items:center}
+.fk-body,.fk-parchment{padding:clamp(3.25rem,7vw,6.75rem) 0}
+.fk-parchment{background:#eae3d5}
+.fk-body h2,.fk-parchment h2{font-size:clamp(2.35rem,5vw,4.8rem);line-height:1;max-width:15ch;letter-spacing:-.045em}
+.fk-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(1.3rem,5vw,4.8rem);align-items:start}
+.fk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2.8rem);margin:2.25rem 0 1rem}
+.fk-grid article{border-top:1px solid var(--line);padding-top:1rem}
+.fk-grid h3{font:clamp(1.55rem,3vw,2.35rem)/1.05 Georgia,serif;margin:0 0 .65rem}
+.fk-body p,.fk-parchment p{font-size:1.07rem;color:#45435e}
+.inner h1{font-size:clamp(2.85rem,6vw,6.25rem);line-height:.97}
+@media(max-width:760px){.fk-grid,.fk-split{grid-template-columns:1fr}.fk-cover{min-height:34rem}.fk-cover>img{object-position:60% 54%}.fk-cover::after{background:linear-gradient(90deg,rgba(17,17,35,.94),rgba(17,17,35,.44))}.site-head nav a{min-height:44px;display:flex;align-items:center}}
+
+/* Keep navigation available without obscuring anchor and focus destinations. */
+html{scroll-padding-top:6.5rem}
+.site-head{position:sticky;top:0;z-index:20}
+.skip{z-index:30}
+@media(max-width:760px){html{scroll-padding-top:10rem}}
